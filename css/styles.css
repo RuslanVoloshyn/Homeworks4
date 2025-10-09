@@ -1,5 +1,7 @@
 @import url(./reset.css);
 
+@import url(./fonts.css);
+
 @import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@400&display=swap');
 
 .container {
